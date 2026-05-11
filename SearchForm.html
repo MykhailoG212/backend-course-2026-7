@@ -1,0 +1,24 @@
+
+<!DOCTYPE html>
+<html>
+<head><title>Inventory Search</title></head>
+<body>
+    <h1>Inventory Search</h1>
+    <p><i>Note: Server supports both GET and POST for this endpoint.</i></p>
+    <form action="/search" method="POST" enctype="application/x-www-form-urlencoded">
+        <label for="id">ID:</label>
+        <input type="text" id="id" name="id" required>
+        <input type="checkbox" id="has_photo" name="has_photo" value="on">
+        <label for="has_photo">Include photo link</label>
+        <button type="submit">Search (POST)</button>
+    </form>
+    <hr>
+    <form action="/search" method="GET">
+        <label for="id_get">ID:</label>
+        <input type="text" id="id_get" name="id" required>
+        <input type="checkbox" id="has_photo_get" name="has_photo" value="true">
+        <label for="has_photo_get">Include photo link</label>
+        <button type="submit">Search (GET)</button>
+    </form>
+</body>
+</html>

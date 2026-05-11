@@ -1,0 +1,131 @@
+{
+    "info": {
+        "name": "Inventory Service API",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+        {
+            "name": "Register Device",
+            "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                    "mode": "formdata",
+                    "formdata": [
+                        {
+                            "key": "inventory_name",
+                            "value": "Laptop",
+                            "type": "text"
+                        },
+                        {
+                            "key": "description",
+                            "value": "Work machine",
+                            "type": "text"
+                        },
+                        {
+                            "key": "photo",
+                            "type": "file",
+                            "src": []
+                        }
+                    ]
+                },
+                "url": {
+                    "raw": "http://127.0.0.1:3000/register",
+                    "host": [
+                        "127",
+                        "0",
+                        "0",
+                        "1"
+                    ],
+                    "port": "3000",
+                    "path": [
+                        "register"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Get Inventory",
+            "request": {
+                "method": "GET",
+                "url": {
+                    "raw": "http://127.0.0.1:3000/inventory",
+                    "host": [
+                        "127",
+                        "0",
+                        "0",
+                        "1"
+                    ],
+                    "port": "3000",
+                    "path": [
+                        "inventory"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Search (POST)",
+            "request": {
+                "method": "POST",
+                "body": {
+                    "mode": "urlencoded",
+                    "urlencoded": [
+                        {
+                            "key": "id",
+                            "value": "REPLACE_WITH_ID",
+                            "type": "text"
+                        },
+                        {
+                            "key": "includePhoto",
+                            "value": "true",
+                            "type": "text"
+                        }
+                    ]
+                },
+                "url": {
+                    "raw": "http://127.0.0.1:3000/search",
+                    "host": [
+                        "127",
+                        "0",
+                        "0",
+                        "1"
+                    ],
+                    "port": "3000",
+                    "path": [
+                        "search"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Search (GET)",
+            "request": {
+                "method": "GET",
+                "url": {
+                    "raw": "http://127.0.0.1:3000/search?id=REPLACE_WITH_ID&includePhoto=true",
+                    "protocol": "http",
+                    "host": [
+                        "127",
+                        "0",
+                        "0",
+                        "1"
+                    ],
+                    "port": "3000",
+                    "path": [
+                        "search"
+                    ],
+                    "query": [
+                        {
+                            "key": "id",
+                            "value": "REPLACE_WITH_ID"
+                        },
+                        {
+                            "key": "includePhoto",
+                            "value": "true"
+                        }
+                    ]
+                }
+            }
+        }
+    ]
+}
